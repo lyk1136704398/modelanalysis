@@ -1,0 +1,42 @@
+# ======== IDE ========
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# ======== Java / Maven ========
+target/
+out/
+build/
+*.class
+*.log
+hs_err_pid*
+
+# ======== Node / Vite ========
+node_modules/
+dist/
+.vite/
+.eslintcache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ======== 本项目运行产物 ========
+logs/
+*.tmp
+tmp/
+.modelanalysis/
+
+# ======== 敏感配置（本地机密） ========
+# application-local.yml 存放真实 API Key / DB 密码，绝对不要入库
+**/application-local.yml
+**/application-local-*.yml
+.env
+.env.local
+.env.*.local
+
+# ======== OS ========
+.DS_Store
+Thumbs.db

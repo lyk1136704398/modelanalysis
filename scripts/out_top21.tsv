@@ -1,0 +1,304 @@
+5SN6	siemens	5SN63328CN	{"pole": "3P", "series": "5SN6", "current": "32", "breaking": "6"}
+5SN6	siemens	5SN64257CN	{"pole": "4P", "series": "5SN6", "current": "25", "breaking": "6"}
+5SN6	siemens	5SN61108CN	{"pole": "1P", "series": "5SN6", "current": "10", "breaking": "6"}
+5SN6	siemens	5SN6116-7CC  1P  C16	{"pole": "1P", "series": "5SN6", "current": "16", "breaking": "6"}
+5SN6	siemens	5SN6116-7CN  1P  C16A	{"pole": "1P", "series": "5SN6", "current": "16", "breaking": "6"}
+5SN6	siemens	5SN61168CN	{"pole": "1P", "series": "5SN6", "current": "16", "breaking": "6"}
+5SN6	siemens	5SN61208CN	{"pole": "1P", "series": "5SN6", "current": "20", "breaking": "6"}
+5SN6	siemens	5SN61257CN	{"pole": "1P", "series": "5SN6", "current": "25", "breaking": "6"}
+5SN6	siemens	5SN61327CN	{"pole": "1P", "series": "5SN6", "current": "32", "breaking": "6"}
+5SN6	siemens	5SN61507CN	{"pole": "1P", "series": "5SN6", "current": "50", "breaking": "6"}
+5SN6	siemens	5SN61637CN	{"pole": "1P", "series": "5SN6", "current": "63", "breaking": "6"}
+5SN6	siemens	5SN6132-7CN 1P C32A	{"pole": "1P", "series": "5SN6", "current": "32", "breaking": "6"}
+5SN6	siemens	5SN6340-7CC 3P C40A	{"pole": "3P", "series": "5SN6", "current": "40", "breaking": "6"}
+5SN6	siemens	5SN6425-7CN 4P C25A	{"pole": "4P", "series": "5SN6", "current": "25", "breaking": "6"}
+5SY6	siemens	5SY6 2P C2A	{"pole": "2P", "series": "5SY6", "current": "2", "breaking": "6"}
+5SY6	siemens	5SY6 2P C4A	{"pole": "2P", "series": "5SY6", "current": "4", "breaking": "6"}
+5SY6	siemens	5SY6 2P CEA	{"pole": "2P", "series": "5SY6", "breaking": "6"}
+5SY6	siemens	5SY6 3P C2A	{"pole": "3P", "series": "5SY6", "current": "2", "breaking": "6"}
+5SY6	siemens	5SY6 3P C3A	{"pole": "3P", "series": "5SY6", "current": "3", "breaking": "6"}
+5SY6	siemens	5SY6 3P C4A	{"pole": "3P", "series": "5SY6", "current": "4", "breaking": "6"}
+5SY6	siemens	5SY61067CC	{"pole": "1P", "series": "5SY6", "current": "6", "breaking": "6"}
+5SY6	siemens	5SY61106CC	{"pole": "1P", "series": "5SY6", "current": "10", "breaking": "6"}
+5SY6	siemens	5SY61107CV	{"pole": "1P", "series": "5SY6", "current": "10", "breaking": "6"}
+5SY6	siemens	5SY65207CC	{"pole": "1P+N", "series": "5SY6", "current": "20", "breaking": "6"}
+5SY6	siemens	5SY65327CC	{"pole": "1P+N", "series": "5SY6", "current": "32", "breaking": "6"}
+5SY6	siemens	5SY61167CC	{"pole": "1P", "series": "5SY6", "current": "16", "breaking": "6"}
+5SY6	siemens	5SY61168CC	{"pole": "1P", "series": "5SY6", "current": "16", "breaking": "6"}
+5SY6	siemens	5SY61207CC	{"pole": "1P", "series": "5SY6", "current": "20", "breaking": "6"}
+5SY6	siemens	5SY61208CC	{"pole": "1P", "series": "5SY6", "current": "20", "breaking": "6"}
+5SY6	siemens	5SY6325-7CC  3P  C25A	{"pole": "3P", "series": "5SY6", "current": "25", "breaking": "6"}
+5SY6	siemens	5SY63327CC	{"pole": "3P", "series": "5SY6", "current": "32", "breaking": "6"}
+5SY6	siemens	5SY6332-7CC   3P  C32A	{"pole": "3P", "series": "5SY6", "current": "32", "breaking": "6"}
+5SY6	siemens	5SY63407CC	{"pole": "3P", "series": "5SY6", "current": "40", "breaking": "6"}
+5SY6	siemens	5SY63507CC	{"pole": "3P", "series": "5SY6", "current": "50", "breaking": "6"}
+5SY6	siemens	5SY6220-7CC 2P C20A	{"pole": "2P", "series": "5SY6", "current": "20", "breaking": "6"}
+BB1-63	beiyuan	BB1-63/1P C10	{"pole": "1P", "series": "BB1-63", "current": "10", "breaking": "6", "frame_current": "63"}
+BB1-63	beiyuan	BB1-63/1P C16	{"pole": "1P", "series": "BB1-63", "current": "16", "breaking": "6", "frame_current": "63"}
+BB1-63	beiyuan	BB1-63/3P D10	{"pole": "3P", "series": "BB1-63", "current": "10", "breaking": "6", "frame_current": "63"}
+BB1-63	beiyuan	BB1-63/3P D16	{"pole": "3P", "series": "BB1-63", "current": "16", "breaking": "6", "frame_current": "63"}
+BB1-63	beiyuan	BB1-63/3P D20	{"pole": "3P", "series": "BB1-63", "current": "20", "breaking": "6", "frame_current": "63"}
+BB1-63	beiyuan	BB1-63/4P C32	{"pole": "4P", "series": "BB1-63", "current": "32", "breaking": "6", "frame_current": "63"}
+BB1-63	beiyuan	BB1-63/4P C40	{"pole": "4P", "series": "BB1-63", "current": "40", "breaking": "6", "frame_current": "63"}
+BB1-63	beiyuan	BB1-63/4P C50	{"pole": "4P", "series": "BB1-63", "current": "50", "breaking": "4.5", "frame_current": "63"}
+BB1-63	beiyuan	BB1-63/3P C20A	{"pole": "3P", "series": "BB1-63", "current": "20", "breaking": "6", "frame_current": "63"}
+BB1-63	beiyuan	BB1-63/3P D10A	{"pole": "3P", "series": "BB1-63", "current": "10", "breaking": "6", "frame_current": "63"}
+BB1-63	beiyuan	BB1-63/4P C63A	{"pole": "4P", "series": "BB1-63", "current": "63", "breaking": "4.5", "frame_current": "63"}
+BB1-63	beiyuan	BB1-63/1P C10A	{"pole": "1P", "series": "BB1-63", "current": "10", "breaking": "6", "frame_current": "63"}
+BB1-63	beiyuan	BB1-63/1P C20A	{"pole": "1P", "series": "BB1-63", "current": "20", "breaking": "6", "frame_current": "63"}
+BB1-63	beiyuan	BB1-63/1P D16A	{"pole": "1P", "series": "BB1-63", "current": "16", "breaking": "6", "frame_current": "63"}
+BB2A-63	beiyuan	BB2A-63  3P  C16	{"pole": "3P", "series": "BB2A-63", "current": "16", "breaking": "6", "frame_current": "63"}
+BB2A-63	beiyuan	BB2A-63  3P  C20	{"pole": "3P", "series": "BB2A-63", "current": "20", "breaking": "6", "frame_current": "63"}
+BB2A-63	beiyuan	BB2A-63/3P C32A	{"pole": "3P", "series": "BB2A-63", "current": "32", "breaking": "6", "frame_current": "63"}
+BB2A-63	beiyuan	BB2A-63/3P C32A +MX+OF2A分励AC230V	{"pole": "3P", "series": "BB2A-63", "current": "32", "breaking": "6", "frame_current": "63"}
+BB2A-63	beiyuan	BB2A-63/3P C40A	{"pole": "3P", "series": "BB2A-63", "current": "40", "breaking": "6", "frame_current": "63"}
+BB2A-63	beiyuan	BB2A-63/3P C50A	{"pole": "3P", "series": "BB2A-63", "current": "50", "breaking": "6", "frame_current": "63"}
+BB2A-63	beiyuan	BB2A-63/3P C63A	{"pole": "3P", "series": "BB2A-63", "current": "63", "breaking": "6", "frame_current": "63"}
+BB2A-63	beiyuan	BB2A-63/4P C40A	{"pole": "4P", "series": "BB2A-63", "current": "40", "breaking": "6", "frame_current": "63"}
+BB2A-63	beiyuan	BB2A-63/4P C63A	{"pole": "4P", "series": "BB2A-63", "current": "63", "breaking": "6", "frame_current": "63"}
+BB2A-63	beiyuan	BB2A-63/4P D63A	{"pole": "4P", "series": "BB2A-63", "current": "63", "breaking": "6", "frame_current": "63"}
+C120	schneider	C120H 3P D 100A	{"pole": "3P", "series": "C120", "current": "100", "breaking": "H"}
+C120	schneider	C120L 1P C100A	{"pole": "1P", "series": "C120", "current": "100", "breaking": "L"}
+C120	schneider	C120L 3P C 125A	{"pole": "3P", "series": "C120", "current": "125", "breaking": "L"}
+C120	schneider	C120L 3P C 63A	{"pole": "3P", "series": "C120", "current": "63", "breaking": "L"}
+C120	schneider	C120L 3P D 125A	{"pole": "3P", "series": "C120", "current": "125", "breaking": "L"}
+C120	schneider	C120L 4P C63A	{"pole": "4P", "series": "C120", "current": "63", "breaking": "L"}
+C120	schneider	C120L 4P C80A+VG AC类 30mA	{"pole": "4P", "series": "C120", "current": "80", "breaking": "L"}
+C120	schneider	C120H 1P C 80A	{"pole": "1P", "series": "C120", "current": "80", "breaking": "H"}
+C120	schneider	C120H 3P C80	{"pole": "3P", "series": "C120", "current": "80", "breaking": "H"}
+C120	schneider	C120H 4P C80	{"pole": "4P", "series": "C120", "current": "80", "breaking": "H"}
+C120	schneider	C120H 1P C125A	{"pole": "1P", "series": "C120", "current": "125", "breaking": "H"}
+C120	schneider	C120H 1P C63A	{"pole": "1P", "series": "C120", "current": "63", "breaking": "H"}
+C65	schneider	C65H 4P C40	{"pole": "4P", "series": "C65", "current": "40", "breaking": "H"}
+C65	schneider	C65N 1P C20	{"pole": "1P", "series": "C65", "current": "20", "breaking": "N"}
+C65	schneider	C65N 1P C6	{"pole": "1P", "series": "C65", "current": "6", "breaking": "N"}
+C65	schneider	C65N 2P C16	{"pole": "2P", "series": "C65", "current": "16", "breaking": "N"}
+C65	schneider	C65N 2P C25	{"pole": "2P", "series": "C65", "current": "25", "breaking": "N"}
+C65	schneider	C65N 4P C25	{"pole": "4P", "series": "C65", "current": "25", "breaking": "N"}
+C65	schneider	C65N 4P D25	{"pole": "4P", "series": "C65", "current": "25", "breaking": "N"}
+C65	schneider	C65H 1P C10A	{"pole": "1P", "series": "C65", "current": "10", "breaking": "H"}
+C65	schneider	C65H 1P C16A	{"pole": "1P", "series": "C65", "current": "16", "breaking": "H"}
+C65	schneider	C65H 1P C20A	{"pole": "1P", "series": "C65", "current": "20", "breaking": "H"}
+C65	schneider	C65H 4P D6A	{"pole": "4P", "series": "C65", "current": "6", "breaking": "H"}
+C65	schneider	C65L 1P C16A	{"pole": "1P", "series": "C65", "current": "16", "breaking": "L"}
+C65	schneider	C65L 3P D40A	{"pole": "3P", "series": "C65", "current": "40", "breaking": "L"}
+C65	schneider	C65N 1P C10A	{"pole": "1P", "series": "C65", "current": "10", "breaking": "N"}
+C65	schneider	C65N 4P D6A	{"pole": "4P", "series": "C65", "current": "6", "breaking": "N"}
+C65-DC	schneider	C65H-DC 1P C20A	{"pole": "1P", "series": "C65-DC", "current": "20", "breaking": "H"}
+C65-DC	schneider	C65H-DC 2P C16A	{"pole": "2P", "series": "C65-DC", "current": "16", "breaking": "H"}
+C65-DC	schneider	C65H-DC 2P C20A	{"pole": "2P", "series": "C65-DC", "current": "20", "breaking": "H"}
+C65-DC	schneider	C65H-DC 2P C25A	{"pole": "2P", "series": "C65-DC", "current": "25", "breaking": "H"}
+C65-DC	schneider	C65H-DC 2P C2A	{"pole": "2P", "series": "C65-DC", "current": "2", "breaking": "H"}
+C65-DC	schneider	C65H-DC 2P C3A	{"pole": "2P", "series": "C65-DC", "current": "3", "breaking": "H"}
+C65-DC	schneider	C65H-DC 2P C4A	{"pole": "2P", "series": "C65-DC", "current": "4", "breaking": "H"}
+C65-DC	schneider	C65H-DC 2P C6A	{"pole": "2P", "series": "C65-DC", "current": "6", "breaking": "H"}
+C65-DC	schneider	C65H-DC C3A 2P+OF-1	{"pole": "2P", "series": "C65-DC", "current": "3", "breaking": "H"}
+C65-DC	schneider	C65N-DC 1P C10A	{"pole": "1P", "series": "C65-DC", "current": "10", "breaking": "N"}
+C65-DC	schneider	C65N-DC 2P C10A	{"pole": "2P", "series": "C65-DC", "current": "10", "breaking": "N"}
+C65-DC	schneider	C65N-DC 2P C20A	{"pole": "2P", "series": "C65-DC", "current": "20", "breaking": "N"}
+C65-DC	schneider	C65N-DC 2P C40A	{"pole": "2P", "series": "C65-DC", "current": "40", "breaking": "N"}
+C65-DC	schneider	C65N-DC2P C63A	{"pole": "2P", "series": "C65-DC", "current": "63", "breaking": "N"}
+C65-DC	schneider	C65N-DC2P C6A	{"pole": "2P", "series": "C65-DC", "current": "6", "breaking": "N"}
+C9	schneider	C9 DPNA VIGI+2P C20	{"pole": "2P", "series": "C9", "current": "20"}
+C9	schneider	C9 1P C10A	{"pole": "1P", "series": "C9", "current": "10", "breaking": "6"}
+C9	schneider	C9 1P C25A	{"pole": "1P", "series": "C9", "current": "25", "breaking": "6"}
+C9	schneider	C9 1P C40A	{"pole": "1P", "series": "C9", "current": "40", "breaking": "6"}
+C9	schneider	C9 1P C6A	{"pole": "1P", "series": "C9", "current": "6", "breaking": "6"}
+C9	schneider	C9 1P D25A	{"pole": "1P", "series": "C9", "current": "25", "breaking": "6"}
+C9	schneider	C9 1P D32A	{"pole": "1P", "series": "C9", "current": "32", "breaking": "6"}
+C9	schneider	C9 1P D40A	{"pole": "1P", "series": "C9", "current": "40", "breaking": "6"}
+C9	schneider	C9 1P D6A	{"pole": "1P", "series": "C9", "current": "6", "breaking": "6"}
+C9	schneider	C9 2P C10A	{"pole": "2P", "series": "C9", "current": "10", "breaking": "6"}
+C9	schneider	C9 2P C40A	{"pole": "2P", "series": "C9", "current": "40", "breaking": "6"}
+C9	schneider	C9 2P C6A	{"pole": "2P", "series": "C9", "current": "6", "breaking": "6"}
+C9	schneider	C9 2P D63A	{"pole": "2P", "series": "C9", "current": "63", "breaking": "6"}
+C9	schneider	C9 3P C10A	{"pole": "3P", "series": "C9", "current": "10", "breaking": "6"}
+C9	schneider	C9 3P C20A+MX＋OF/AC110-400V	{"pole": "3P", "series": "C9", "current": "20", "breaking": "6"}
+C9	schneider	C9 3P C25A+MX＋OF/AC110-400V	{"pole": "3P", "series": "C9", "current": "25", "breaking": "6"}
+C9	schneider	C9 3P D63A	{"pole": "3P", "series": "C9", "current": "63", "breaking": "6"}
+C9	schneider	C9 3P D6A	{"pole": "3P", "series": "C9", "current": "6", "breaking": "6"}
+C9	schneider	C9 4P C16A	{"pole": "4P", "series": "C9", "current": "16", "breaking": "6"}
+CDB6i	delixi	CDB6i 3P C型 25A+MX+OF6/AC110-415V/DC110-130V	{"pole": "3P", "series": "CDB6i", "current": "25", "breaking": "6"}
+CDB6i	delixi	CDB6i 3P C型 25A+OF6+MX+OF6/AC/DC24V/48V	{"pole": "3P", "series": "CDB6i", "current": "25", "breaking": "6"}
+CDB6i	delixi	CDB6i 3P C型 2A	{"pole": "3P", "series": "CDB6i", "current": "2", "breaking": "6"}
+CDB6i	delixi	CDB6i 3P C型 32A+MX+OF6/AC110-415V/DC110-130V	{"pole": "3P", "series": "CDB6i", "current": "32", "breaking": "6"}
+CDB6i	delixi	CDB6i1D20	{"pole": "1P", "series": "CDB6i", "current": "20", "breaking": "6"}
+CDB6i	delixi	CDB6i2C16	{"pole": "2P", "series": "CDB6i", "current": "16", "breaking": "6"}
+CDB6i	delixi	CDB6i2C6	{"pole": "2P", "series": "CDB6i", "current": "6", "breaking": "6"}
+CDB6i	delixi	CDB6i-63 /2P C40A	{"pole": "2P", "series": "CDB6i", "current": "40", "breaking": "6"}
+CDB6i	delixi	CDB6i-63 /3P C16A	{"pole": "3P", "series": "CDB6i", "current": "16", "breaking": "6"}
+CDB6i	delixi	CDB6i-63 /3P C20A	{"pole": "3P", "series": "CDB6i", "current": "20", "breaking": "6"}
+CDB6i	delixi	CDB6i-63 /3P C25A	{"pole": "3P", "series": "CDB6i", "current": "25", "breaking": "6"}
+CDB6i	delixi	CDB6i-63 /3P C32A	{"pole": "3P", "series": "CDB6i", "current": "32", "breaking": "6"}
+CDB6i	delixi	CDB6Pi 1P D型 20A	{"pole": "1P", "series": "CDB6i", "current": "20", "breaking": "6"}
+CDB6i	delixi	CDB6Pi 1P D型 25A	{"pole": "1P", "series": "CDB6i", "current": "25", "breaking": "6"}
+CDB6i	delixi	CDB6Pi 3P D型 50A	{"pole": "3P", "series": "CDB6i", "current": "50", "breaking": "6"}
+CDB6i	delixi	CDB6Pi 3P D型 63A	{"pole": "3P", "series": "CDB6i", "current": "63", "breaking": "6"}
+CDB6i	delixi	CDB6Pi 3P D型 6A	{"pole": "3P", "series": "CDB6i", "current": "6", "breaking": "6"}
+CH3N-63	NULL	CH3N-63 C1/3	{"pole": "3P", "series": "CH3N-63", "current": "1", "breaking": "6", "frame_current": "63"}
+CH3N-63	NULL	CH3N-63 C10/3	{"pole": "3P", "series": "CH3N-63", "current": "10", "breaking": "6", "frame_current": "63"}
+CH3N-63	NULL	CH3N-63 C16/1	{"pole": "1P", "series": "CH3N-63", "current": "16", "breaking": "6", "frame_current": "63"}
+CH3N-63	NULL	CH3N-63 D16/1	{"pole": "1P", "series": "CH3N-63", "current": "16", "breaking": "6", "frame_current": "63"}
+CH3N-63	NULL	CH3N-63 D16/3	{"pole": "3P", "series": "CH3N-63", "current": "16", "breaking": "6", "frame_current": "63"}
+CH3N-63	NULL	CH3N-63 D20/1	{"pole": "1P", "series": "CH3N-63", "current": "20", "breaking": "6", "frame_current": "63"}
+CH3N-63	NULL	CH3N-63 D63/3	{"pole": "3P", "series": "CH3N-63", "current": "63", "breaking": "6", "frame_current": "63"}
+CH3N-63	NULL	CH3N-63  1P  C10	{"pole": "1P", "series": "CH3N-63", "current": "10", "breaking": "6", "frame_current": "63"}
+CH3N-63	NULL	CH3N-63 3P C32A	{"pole": "3P", "series": "CH3N-63", "current": "32", "breaking": "6", "frame_current": "63"}
+CH3N-63	NULL	（禁用）CH3N-63/1P C20A	{"pole": "1P", "series": "CH3N-63", "current": "20", "breaking": "6", "frame_current": "63"}
+CH3N-63	NULL	CH3N-63/4P C63A	{"pole": "4P", "series": "CH3N-63", "current": "63", "breaking": "6", "frame_current": "63"}
+CH3N-63	NULL	CH3N-63/4P D63A	{"pole": "4P", "series": "CH3N-63", "current": "63", "breaking": "6", "frame_current": "63"}
+CH3N-63	NULL	CH3N-63/2P C20A	{"pole": "2P", "series": "CH3N-63", "current": "20", "breaking": "6", "frame_current": "63"}
+DZ47-60	chint	DZ47-60 2P C20 6kA 透明外壳	{"pole": "2P", "series": "DZ47-60", "current": "20", "breaking": "6", "frame_current": "60"}
+DZ47-60	chint	DZ47-60 C16 1P 透明外壳	{"pole": "1P", "series": "DZ47-60", "current": "16", "breaking": "6", "frame_current": "60"}
+DZ47-60	chint	DZ47-60 C20 3P 透明外壳	{"pole": "3P", "series": "DZ47-60", "current": "20", "breaking": "6", "frame_current": "60"}
+DZ47-60	chint	DZ47-60 C25 2P 透明外壳	{"pole": "2P", "series": "DZ47-60", "current": "25", "breaking": "6", "frame_current": "60"}
+DZ47-60	chint	DZ47-60 C25 3P 透明外壳	{"pole": "3P", "series": "DZ47-60", "current": "25", "breaking": "6", "frame_current": "60"}
+DZ47-60	chint	DZ47-60 C40 2P 透明外壳	{"pole": "2P", "series": "DZ47-60", "current": "40", "breaking": "6", "frame_current": "60"}
+DZ47-60	chint	DZ47-60 C50 2P 透明外壳	{"pole": "2P", "series": "DZ47-60", "current": "50", "breaking": "4", "frame_current": "60"}
+DZ47-60	chint	DZ47-60  1P  C20	{"pole": "1P", "series": "DZ47-60", "current": "20", "breaking": "6", "frame_current": "60"}
+DZ47-60	chint	DZ47-60  1P  D20	{"pole": "1P", "series": "DZ47-60", "current": "20", "breaking": "4", "frame_current": "60"}
+DZ47-60	chint	DZ47-60  2P  C32	{"pole": "2P", "series": "DZ47-60", "current": "32", "breaking": "6", "frame_current": "60"}
+DZ47-60	chint	DZ47-60  3P  D32	{"pole": "3P", "series": "DZ47-60", "current": "32", "breaking": "4", "frame_current": "60"}
+DZ47-60	chint	DZ47-60/2P D40A	{"pole": "2P", "series": "DZ47-60", "current": "40", "breaking": "4", "frame_current": "60"}
+HSM8-63	huatong	HSM8-63 C16/1	{"pole": "1P", "series": "HSM8-63", "current": "16", "breaking": "6", "frame_current": "63"}
+HSM8-63	huatong	HSM8-63 C16/2	{"pole": "2P", "series": "HSM8-63", "current": "16", "breaking": "6", "frame_current": "63"}
+HSM8-63	huatong	HSM8-63 C32/3	{"pole": "3P", "series": "HSM8-63", "current": "32", "breaking": "6", "frame_current": "63"}
+HSM8-63	huatong	HSM8-63 C40/3	{"pole": "3P", "series": "HSM8-63", "current": "40", "breaking": "6", "frame_current": "63"}
+HSM8-63	huatong	HSM8-63 C63/2	{"pole": "2P", "series": "HSM8-63", "current": "63", "breaking": "4", "frame_current": "63"}
+HSM8-63	huatong	HSM8-63 C63/3	{"pole": "3P", "series": "HSM8-63", "current": "63", "breaking": "4", "frame_current": "63"}
+HSM8-63	huatong	HSM8-63/C16A/1P	{"pole": "1P", "series": "HSM8-63", "current": "16", "breaking": "6", "frame_current": "63"}
+HSM8-63	huatong	HSM8-63/C32A/2P	{"pole": "2P", "series": "HSM8-63", "current": "32", "breaking": "6", "frame_current": "63"}
+HSM8-63	huatong	HSM8-63/C40A/2P	{"pole": "2P", "series": "HSM8-63", "current": "40", "breaking": "6", "frame_current": "63"}
+HSM8-63	huatong	HSM8-63 1P C10A	{"pole": "1P", "series": "HSM8-63", "current": "10", "breaking": "6", "frame_current": "63"}
+HSM8-63	huatong	HSM8-63 3P D32A	{"pole": "3P", "series": "HSM8-63", "current": "32", "breaking": "6", "frame_current": "63"}
+HSM8-63	huatong	HSM8-63 3P D40A	{"pole": "3P", "series": "HSM8-63", "current": "40", "breaking": "6", "frame_current": "63"}
+HSM8-63	huatong	HSM8-631PC16A	{"pole": "1P", "series": "HSM8-63", "current": "16", "breaking": "6", "frame_current": "63"}
+MB1Q-63	minyou	MB1Q-63 C20/3+MX AC230V/380V	{"pole": "3P", "series": "MB1Q-63", "current": "20", "frame_current": "63"}
+MB1Q-63	minyou	MB1Q-63 C25/1	{"pole": "1P", "series": "MB1Q-63", "current": "25", "frame_current": "63"}
+MB1Q-63	minyou	MB1Q-63 C25/2	{"pole": "2P", "series": "MB1Q-63", "current": "25", "frame_current": "63"}
+MB1Q-63	minyou	MB1Q-63 C25/3	{"pole": "3P", "series": "MB1Q-63", "current": "25", "frame_current": "63"}
+MB1Q-63	minyou	MB1Q-63 C25/3 单磁	{"pole": "3P", "series": "MB1Q-63", "current": "25", "frame_current": "63"}
+MB1Q-63	minyou	MB1Q-63 C25/3+MX AC230V/380V	{"pole": "3P", "series": "MB1Q-63", "current": "25", "frame_current": "63"}
+MB1Q-63	minyou	MB1Q-63 C32/3	{"pole": "3P", "series": "MB1Q-63", "current": "32", "frame_current": "63"}
+MB1Q-63	minyou	MB1Q-63 C32/3 单磁	{"pole": "3P", "series": "MB1Q-63", "current": "32", "frame_current": "63"}
+MB1Q-63	minyou	MB1Q-63 D20/3	{"pole": "3P", "series": "MB1Q-63", "current": "20", "frame_current": "63"}
+MB1Q-63	minyou	MB1Q-63 D25/3	{"pole": "3P", "series": "MB1Q-63", "current": "25", "frame_current": "63"}
+MB1Q-63	minyou	MB1Q-63 D25/3 单磁	{"pole": "3P", "series": "MB1Q-63", "current": "25", "frame_current": "63"}
+MB1Q-63	minyou	MB1Q-63 D32/3 单磁	{"pole": "3P", "series": "MB1Q-63", "current": "32", "frame_current": "63"}
+MB1Q-63	minyou	MB1Q-63 D50/3 单磁	{"pole": "3P", "series": "MB1Q-63", "current": "50", "frame_current": "63"}
+MB1Q-63	minyou	MB1Q-63 D63/3	{"pole": "3P", "series": "MB1Q-63", "current": "63", "frame_current": "63"}
+MB2-63	minyou	MB2-63 C25/3	{"pole": "3P", "series": "MB2-63", "current": "25", "breaking": "6", "frame_current": "63"}
+MB2-63	minyou	MB2-63 C32/3	{"pole": "3P", "series": "MB2-63", "current": "32", "breaking": "6", "frame_current": "63"}
+MB2-63	minyou	MB2-63 C40/1	{"pole": "1P", "series": "MB2-63", "current": "40", "breaking": "6", "frame_current": "63"}
+MB2-63	minyou	MB2H-63/D32A/3P	{"pole": "3P", "series": "MB2-63", "current": "32", "breaking": "H", "frame_current": "63"}
+MB2-63	minyou	MB2H-63/D40A/3P	{"pole": "3P", "series": "MB2-63", "current": "40", "breaking": "H", "frame_current": "63"}
+MB2-63	minyou	MB2H-63/D50A/3P	{"pole": "3P", "series": "MB2-63", "current": "50", "breaking": "H", "frame_current": "63"}
+MB2-63	minyou	MB2H-63/D63A/3P	{"pole": "3P", "series": "MB2-63", "current": "63", "breaking": "H", "frame_current": "63"}
+MB2-63	minyou	MB2-63 1P C16A	{"pole": "1P", "series": "MB2-63", "current": "16", "breaking": "6", "frame_current": "63"}
+MB2-63	minyou	MB2H-63 3P D40A	{"pole": "3P", "series": "MB2-63", "current": "40", "breaking": "H", "frame_current": "63"}
+MB2-63	minyou	MB2-63/C1/4P	{"pole": "4P", "series": "MB2-63", "current": "1", "breaking": "6", "frame_current": "63"}
+MB2-63	minyou	MB2-63/C10/1P	{"pole": "1P", "series": "MB2-63", "current": "10", "breaking": "6", "frame_current": "63"}
+NB1Z-63	chint	NB1Z-63 2P C10 AC400V DC220V(R)	{"pole": "2P", "series": "NB1Z-63", "current": "10", "breaking": "10", "frame_current": "63"}
+NB1Z-63	chint	NB1Z-63 2P C16 AC400V DC220V(R)	{"pole": "2P", "series": "NB1Z-63", "current": "16", "breaking": "10", "frame_current": "63"}
+NB1Z-63	chint	NB1Z-63 2P C2 AC400V DC220V(R)	{"pole": "2P", "series": "NB1Z-63", "current": "2", "breaking": "10", "frame_current": "63"}
+NB1Z-63	chint	NB1Z-63 2P C20 AC400V DC220V(R)	{"pole": "2P", "series": "NB1Z-63", "current": "20", "breaking": "10", "frame_current": "63"}
+NB1Z-63	chint	NB1Z-63 2P C25 AC400V DC220V(R)	{"pole": "2P", "series": "NB1Z-63", "current": "25", "breaking": "10", "frame_current": "63"}
+NB1Z-63	chint	NB1Z-63 2P C3 AC400V DC220V(R)	{"pole": "2P", "series": "NB1Z-63", "current": "3", "breaking": "10", "frame_current": "63"}
+NB1Z-63	chint	NB1Z-63 2P C4 AC400V DC220V(R)	{"pole": "2P", "series": "NB1Z-63", "current": "4", "breaking": "10", "frame_current": "63"}
+NB1Z-63	chint	NB1Z-63 2P C40 AC400V DC220V(R)	{"pole": "2P", "series": "NB1Z-63", "current": "40", "breaking": "10", "frame_current": "63"}
+NB1Z-63	chint	NB1Z-63 2P C6 AC400V DC220V(R)	{"pole": "2P", "series": "NB1Z-63", "current": "6", "breaking": "10", "frame_current": "63"}
+NB1Z-63	chint	NB1Z-63 2P C10A AC400V DC220V(R)	{"pole": "2P", "series": "NB1Z-63", "current": "10", "breaking": "10", "frame_current": "63"}
+NBH-63	NULL	NBH-63 1P C10	{"pole": "1P", "series": "NBH-63", "current": "10", "breaking": "6", "frame_current": "63"}
+NBH-63	NULL	NBH-63 1P C10 专供	{"pole": "1P", "series": "NBH-63", "current": "10", "breaking": "6", "frame_current": "63"}
+NBH-63	NULL	NBH-63 1P C16	{"pole": "1P", "series": "NBH-63", "current": "16", "breaking": "6", "frame_current": "63"}
+NBH-63	NULL	NBH-63 1P C20	{"pole": "1P", "series": "NBH-63", "current": "20", "breaking": "6", "frame_current": "63"}
+NBH-63	NULL	NBH-63 1P C25	{"pole": "1P", "series": "NBH-63", "current": "25", "breaking": "6", "frame_current": "63"}
+NBH-63	NULL	NBH-63 1P C32	{"pole": "1P", "series": "NBH-63", "current": "32", "breaking": "6", "frame_current": "63"}
+NBH-63	NULL	NBH-63 1P C40	{"pole": "1P", "series": "NBH-63", "current": "40", "breaking": "6", "frame_current": "63"}
+NBH-63	NULL	NBH-63 1P D16	{"pole": "1P", "series": "NBH-63", "current": "16", "breaking": "6", "frame_current": "63"}
+NBH-63	NULL	NBH-63 1P D20	{"pole": "1P", "series": "NBH-63", "current": "20", "breaking": "6", "frame_current": "63"}
+NBH-63	NULL	NBH-63 2P C16	{"pole": "2P", "series": "NBH-63", "current": "16", "breaking": "6", "frame_current": "63"}
+NBH-63	NULL	NBH-63 2P C2	{"pole": "2P", "series": "NBH-63", "current": "2", "breaking": "6", "frame_current": "63"}
+NBH-63	NULL	NBH-63 2P C25	{"pole": "2P", "series": "NBH-63", "current": "25", "breaking": "6", "frame_current": "63"}
+NBH-63	NULL	NBH-63  3P  D32	{"pole": "3P", "series": "NBH-63", "current": "32", "breaking": "6", "frame_current": "63"}
+NBH-63	NULL	NBH-63  4P  C40	{"pole": "4P", "series": "NBH-63", "current": "40", "breaking": "6", "frame_current": "63"}
+NBH-63	NULL	NBH-63 1P C25A	{"pole": "1P", "series": "NBH-63", "current": "25", "breaking": "6", "frame_current": "63"}
+NBH-63	NULL	NBH-63 3P C10A	{"pole": "3P", "series": "NBH-63", "current": "10", "breaking": "6", "frame_current": "63"}
+NDB2-63	nader	NDB2-63 B16/1	{"pole": "1P", "series": "NDB2-63", "current": "16", "breaking": "10", "frame_current": "63"}
+NDB2-63	nader	NDB2-63 C16 3P	{"pole": "3P", "series": "NDB2-63", "current": "16", "breaking": "10", "frame_current": "63"}
+NDB2-63	nader	NDB2-63 D25/2	{"pole": "2P", "series": "NDB2-63", "current": "25", "breaking": "10", "frame_current": "63"}
+NDB2-63	nader	NDB2-63 D32/2	{"pole": "2P", "series": "NDB2-63", "current": "32", "breaking": "10", "frame_current": "63"}
+NDB2-63	nader	NDB2-63/3P D10A	{"pole": "3P", "series": "NDB2-63", "current": "10", "breaking": "10", "frame_current": "63"}
+NDB2-63	nader	NDB2-63C16/2	{"pole": "2P", "series": "NDB2-63", "current": "16", "breaking": "10", "frame_current": "63"}
+NDB2-63	nader	NDB2-63C16/3	{"pole": "3P", "series": "NDB2-63", "current": "16", "breaking": "10", "frame_current": "63"}
+NDB2-63	nader	NDB2-63C20/1	{"pole": "1P", "series": "NDB2-63", "current": "20", "breaking": "10", "frame_current": "63"}
+NDB2-63	nader	NDB2-63C25/3	{"pole": "3P", "series": "NDB2-63", "current": "25", "breaking": "10", "frame_current": "63"}
+NDB2-63	nader	NDB2-63D32/3	{"pole": "3P", "series": "NDB2-63", "current": "32", "breaking": "10", "frame_current": "63"}
+NDB2-63	nader	NDB2-63D40/3	{"pole": "3P", "series": "NDB2-63", "current": "40", "breaking": "10", "frame_current": "63"}
+NDB2-63	nader	NDB2-63 C4/2	{"pole": "2P", "series": "NDB2-63", "current": "4", "breaking": "10", "frame_current": "63"}
+NDB2-63	nader	NDB2-63 C6/2	{"pole": "2P", "series": "NDB2-63", "current": "6", "breaking": "10", "frame_current": "63"}
+NXB-63	chint	NXB-63 4P D63	{"pole": "4P", "series": "NXB-63", "current": "63", "breaking": "6", "frame_current": "63"}
+NXB-63	chint	NBX-63  2P  C40	{"pole": "2P", "series": "NXB-63", "current": "40", "breaking": "6", "frame_current": "63"}
+NXB-63	chint	NXB-63  1P  C16	{"pole": "1P", "series": "NXB-63", "current": "16", "breaking": "6", "frame_current": "63"}
+NXB-63	chint	NXB-63  1P  C20	{"pole": "1P", "series": "NXB-63", "current": "20", "breaking": "6", "frame_current": "63"}
+NXB-63	chint	NXB-63  1P  C32A	{"pole": "1P", "series": "NXB-63", "current": "32", "breaking": "6", "frame_current": "63"}
+NXB-63	chint	NXB-63  2P  C6	{"pole": "2P", "series": "NXB-63", "current": "6", "breaking": "6", "frame_current": "63"}
+NXB-63	chint	NXB-63  3P  C25	{"pole": "3P", "series": "NXB-63", "current": "25", "breaking": "6", "frame_current": "63"}
+NXB-63	chint	NXB-63  4P  C40	{"pole": "4P", "series": "NXB-63", "current": "40", "breaking": "6", "frame_current": "63"}
+NXB-63	chint	NXB-63/3P C20A+AX-X1+SHT-X1(分励电压AC230V)	{"pole": "3P", "series": "NXB-63", "current": "20", "breaking": "6", "frame_current": "63"}
+NXB-63	chint	NXB-63 3P C6A 415V	{"pole": "3P", "series": "NXB-63", "current": "6", "breaking": "6", "frame_current": "63"}
+NXB-63	chint	NXB-63 3P D16A 415V	{"pole": "3P", "series": "NXB-63", "current": "16", "breaking": "6", "frame_current": "63"}
+NXB-63	chint	NXB-63/2P D32A	{"pole": "2P", "series": "NXB-63", "current": "32", "breaking": "6", "frame_current": "63"}
+NXB-63	chint	NXB-63/2P D63A	{"pole": "2P", "series": "NXB-63", "current": "63", "breaking": "6", "frame_current": "63"}
+RMC3-63	people	RMC3-63 D16A/2P	{"pole": "2P", "series": "RMC3-63", "current": "16", "breaking": "6", "frame_current": "63"}
+RMC3-63	people	RMC3-63 D40A/4P	{"pole": "4P", "series": "RMC3-63", "current": "40", "breaking": "6", "frame_current": "63"}
+RMC3-63	people	RMC3-63 C25A/2P	{"pole": "2P", "series": "RMC3-63", "current": "25", "breaking": "6", "frame_current": "63"}
+RMC3-63	people	RMC3-63 C32A/1P 单磁	{"pole": "1P", "series": "RMC3-63", "current": "16", "breaking": "6", "frame_current": "63"}
+RMC3-63	people	RMC3-63 D20A/3P	{"pole": "3P", "series": "RMC3-63", "current": "20", "breaking": "6", "frame_current": "63"}
+RMC3-63	people	RMC3-63 D32A/3P	{"pole": "3P", "series": "RMC3-63", "current": "32", "breaking": "6", "frame_current": "63"}
+RMC3-63	people	RMC3-63/2P C16A	{"pole": "2P", "series": "RMC3-63", "current": "16", "breaking": "6", "frame_current": "63"}
+RMC3-63	people	RMC3-63 C16A/1	{"pole": "1P", "series": "RMC3-63", "current": "16", "breaking": "6", "frame_current": "63"}
+RMC3-63	people	RMC3-63 C20A/2P	{"pole": "2P", "series": "RMC3-63", "current": "20", "breaking": "6", "frame_current": "63"}
+RMC3-63	people	RMC3-63 C32A/3P+MX(DC24V)+OF	{"pole": "3P", "series": "RMC3-63", "current": "32", "breaking": "6", "frame_current": "63"}
+RMC3-63	people	RMC3-63 C32A/3P+MXDC24V+2OF	{"pole": "3P", "series": "RMC3-63", "current": "32", "breaking": "6", "frame_current": "63"}
+RMC3-63	people	RMC3-63 C32A/4P	{"pole": "4P", "series": "RMC3-63", "current": "32", "breaking": "6", "frame_current": "63"}
+RMC3-63	people	RMC3-63 C63A/4P	{"pole": "4P", "series": "RMC3-63", "current": "63", "breaking": "6", "frame_current": "63"}
+RMC3-63	people	RMC3-63 D10A/4P	{"pole": "4P", "series": "RMC3-63", "current": "10", "breaking": "6", "frame_current": "63"}
+RMC3-63	people	RMC3-63 D16A/3	{"pole": "3P", "series": "RMC3-63", "current": "16", "breaking": "6", "frame_current": "63"}
+RMC3-63	people	RMC3-63 D20A/4P	{"pole": "4P", "series": "RMC3-63", "current": "20", "breaking": "6", "frame_current": "63"}
+S200	abb	S201-B10	{"pole": "1P", "series": "S200", "current": "10", "breaking": "6"}
+S200	abb	S201-B16	{"pole": "1P", "series": "S200", "current": "16", "breaking": "6"}
+S200	abb	S201-B40	{"pole": "1P", "series": "S200", "current": "40", "breaking": "6"}
+S200	abb	S201-C16 NA	{"pole": "1+NA", "series": "S200", "current": "16", "breaking": "6"}
+S200	abb	S201-C2	{"pole": "1P", "series": "S200", "current": "2", "breaking": "6"}
+S200	abb	S201-C20 NA	{"pole": "1+NA", "series": "S200", "current": "20", "breaking": "6"}
+S200	abb	S201-C40 NA	{"pole": "1+NA", "series": "S200", "current": "40", "breaking": "6"}
+S200	abb	S201-D10 NA	{"pole": "1+NA", "series": "S200", "current": "10", "breaking": "6"}
+S200	abb	S201-D16 NA	{"pole": "1+NA", "series": "S200", "current": "16", "breaking": "6"}
+S200	abb	S201-D25 NA	{"pole": "1+NA", "series": "S200", "current": "25", "breaking": "6"}
+S200	abb	S202-B16	{"pole": "2P", "series": "S200", "current": "16", "breaking": "6"}
+S200	abb	S202-C2	{"pole": "2P", "series": "S200", "current": "2", "breaking": "6"}
+S200	abb	S202-C3	{"pole": "2P", "series": "S200", "current": "3", "breaking": "6"}
+S200	abb	S202-K40	{"pole": "2P", "series": "S200", "current": "40", "breaking": "6"}
+S200	abb	S202-K6	{"pole": "2P", "series": "S200", "current": "6", "breaking": "6"}
+S200	abb	S203-D4	{"pole": "3P", "series": "S200", "current": "4", "breaking": "6"}
+S200	abb	S203-D80	{"pole": "3P", "series": "S200", "current": "80", "breaking": "6"}
+S200	abb	S203-K25	{"pole": "3P", "series": "S200", "current": "25", "breaking": "6"}
+S200	abb	S203-K32	{"pole": "3P", "series": "S200", "current": "32", "breaking": "6"}
+S200	abb	S203-K40	{"pole": "3P", "series": "S200", "current": "40", "breaking": "6"}
+S200	abb	S203-K50	{"pole": "3P", "series": "S200", "current": "50", "breaking": "6"}
+S200	abb	S201-NA-C20	{"pole": "1+NA", "series": "S200", "current": "20", "breaking": "6"}
+TGB1N-63	tengen	TGB1N-63 1P C10	{"pole": "1P", "series": "TGB1N-63", "current": "10", "breaking": "6", "frame_current": "63"}
+TGB1N-63	tengen	TGB1N-63 3P C6	{"pole": "3P", "series": "TGB1N-63", "current": "6", "breaking": "6", "frame_current": "63"}
+TGB1N-63	tengen	TGB1N-63 1P C16A	{"pole": "1P", "series": "TGB1N-63", "current": "16", "breaking": "6", "frame_current": "63"}
+TGB1N-63	tengen	TGB1N-63 1P C16A(祥云3.0)	{"pole": "1P", "series": "TGB1N-63", "current": "16", "breaking": "6", "frame_current": "63"}
+TGB1N-63	tengen	TGB1N-63 1P C20A	{"pole": "1P", "series": "TGB1N-63", "current": "20", "breaking": "6", "frame_current": "63"}
+TGB1N-63	tengen	TGB1N-63 1P C20A(祥云3.0)	{"pole": "1P", "series": "TGB1N-63", "current": "20", "breaking": "6", "frame_current": "63"}
+TGB1N-63	tengen	TGB1N-63 1P C25A(祥云3.0)	{"pole": "1P", "series": "TGB1N-63", "current": "25", "breaking": "6", "frame_current": "63"}
+TGB1N-63	tengen	TGB1N-63 1P C32A	{"pole": "1P", "series": "TGB1N-63", "current": "32", "breaking": "6", "frame_current": "63"}
+TGB1N-63	tengen	TGB1N-63 1P C32A(祥云3.0)	{"pole": "1P", "series": "TGB1N-63", "current": "32", "breaking": "6", "frame_current": "63"}
+TGB1N-63	tengen	TGB1N-63 1P C40A	{"pole": "1P", "series": "TGB1N-63", "current": "40", "breaking": "6", "frame_current": "63"}
+TGB1N-63	tengen	TGB1N-63 1P C40A(祥云3.0)	{"pole": "1P", "series": "TGB1N-63", "current": "40", "breaking": "6", "frame_current": "63"}
+TGB1N-63	tengen	TGB1N-63 1P C50A(祥云3.0)	{"pole": "1P", "series": "TGB1N-63", "current": "50", "breaking": "6", "frame_current": "63"}
+TGB1N-63	tengen	TGB1N-63 1P D20A	{"pole": "1P", "series": "TGB1N-63", "current": "20", "breaking": "6", "frame_current": "63"}
+TGB1N-63	tengen	TGB1N-63 2P C16A	{"pole": "2P", "series": "TGB1N-63", "current": "16", "breaking": "6", "frame_current": "63"}

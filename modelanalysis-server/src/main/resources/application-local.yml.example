@@ -1,0 +1,14 @@
+# ===============================================================
+# 本地机密覆盖文件示例。
+# 复制此文件为 application-local.yml 并填入你自己的真实值后启动即可。
+# 该文件会被 application.yml 的 spring.config.import 以 optional 方式加载，
+# 其中的字段会覆盖 application.yml / application-dev.yml 里同名字段。
+#
+# 实际的 application-local.yml 已在根 .gitignore 中忽略，请不要提交真实 key。
+# ===============================================================
+modelanalysis:
+  llm:
+    # 阿里云百炼（dashscope）API Key：https://bailian.console.aliyun.com/
+    api-key: sk-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+    # 可选：覆盖默认模型
+    # parse-model: qwen-plus-latest

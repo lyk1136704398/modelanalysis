@@ -1,0 +1,14 @@
+node_modules/
+dist/
+dist-ssr/
+*.local
+.vscode/
+.idea/
+.DS_Store
+*.log
+.npmrc
+.env
+.env.*
+!.env.example
+src/types/auto-imports.d.ts
+src/types/components.d.ts

@@ -1,0 +1,14 @@
+target/
+*.iml
+.idea/
+.vscode/
+.DS_Store
+logs/
+*.log
+.env
+.env.*
+!.env.example
+HELP.md
+build/
+out/
+dependency-reduced-pom.xml
